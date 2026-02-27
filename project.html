@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details | Durian Asset Partnership</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🌴</span>
+                <span class="logo-text">Durian Asset Partnership</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li><a href="about.html" class="nav-link" data-i18n="nav.about">About Us</a></li>
+                <li><a href="project.html" class="nav-link active" data-i18n="nav.project">Project</a></li>
+                <li><a href="partnership.html" class="nav-link" data-i18n="nav.partnership">Partnership</a></li>
+                <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                <li class="lang-switch">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="zh">中文</button>
+                </li>
+                <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                    🌙
+                </button>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1 data-i18n="project.title">Project Details</h1>
+                <p data-i18n="project.subtitle">Premium Durian Orchards Across Thailand - North, Central, Northeast, South, West</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="section">
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+                <h2 data-i18n="project.overview.title" style="font-size: 1.75rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--spacing-md);">Project Overview</h2>
+                <p data-i18n="project.overview.description" style="color: var(--color-text-secondary); margin-bottom: var(--spacing-lg); line-height: 1.8;">Durian can be successfully cultivated in all regions of Thailand. Each region offers unique climate conditions that contribute to the distinct characteristics of the fruit.</p>
+                
+                <!-- Regional Cultivation Info -->
+                <div style="background: var(--color-bg-secondary); border-radius: var(--radius-lg); padding: var(--spacing-xl); margin-bottom: var(--spacing-2xl);">
+                    <h3 data-i18n="project.regions.title" style="font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--spacing-lg);">Durian Cultivation Regions in Thailand</h3>
+                    <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--spacing-md);">
+                        <div class="feature-card" style="padding: var(--spacing-lg);">
+                            <div class="feature-icon" style="font-size: 2rem; margin-bottom: var(--spacing-sm);">🏔️</div>
+                            <h4 data-i18n="project.regions.north.title" style="color: var(--color-primary); margin-bottom: var(--spacing-xs);">Northern Thailand</h4>
+                            <p data-i18n="project.regions.north.desc" style="font-size: 0.875rem; color: var(--color-text-secondary);">Cool climate, mountainous terrain</p>
+                        </div>
+                        <div class="feature-card" style="padding: var(--spacing-lg);">
+                            <div class="feature-icon" style="font-size: 2rem; margin-bottom: var(--spacing-sm);">🏛️</div>
+                            <h4 data-i18n="project.regions.central.title" style="color: var(--color-primary); margin-bottom: var(--spacing-xs);">Central Thailand</h4>
+                            <p data-i18n="project.regions.central.desc" style="font-size: 0.875rem; color: var(--color-text-secondary);">Fertile plains, river basins</p>
+                        </div>
+                        <div class="feature-card" style="padding: var(--spacing-lg);">
+                            <div class="feature-icon" style="font-size: 2rem; margin-bottom: var(--spacing-sm);">🌾</div>
+                            <h4 data-i18n="project.regions.northeast.title" style="color: var(--color-primary); margin-bottom: var(--spacing-xs);">Northeastern Thailand</h4>
+                            <p data-i18n="project.regions.northeast.desc" style="font-size: 0.875rem; color: var(--color-text-secondary);">Korat Plateau, unique soil</p>
+                        </div>
+                        <div class="feature-card" style="padding: var(--spacing-lg);">
+                            <div class="feature-icon" style="font-size: 2rem; margin-bottom: var(--spacing-sm);">🌊</div>
+                            <h4 data-i18n="project.regions.south.title" style="color: var(--color-primary); margin-bottom: var(--spacing-xs);">Southern Thailand</h4>
+                            <p data-i18n="project.regions.south.desc" style="font-size: 0.875rem; color: var(--color-text-secondary);">Humid tropical climate, premium quality</p>
+                        </div>
+                        <div class="feature-card" style="padding: var(--spacing-lg);">
+                            <div class="feature-icon" style="font-size: 2rem; margin-bottom: var(--spacing-sm);">🌄</div>
+                            <h4 data-i18n="project.regions.west.title" style="color: var(--color-primary); margin-bottom: var(--spacing-xs);">Western Thailand</h4>
+                            <p data-i18n="project.regions.west.desc" style="font-size: 0.875rem; color: var(--color-text-secondary);">River valleys, fertile soil</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <p data-i18n="project.overview.paragraph2" style="color: var(--color-text-secondary); margin-bottom: var(--spacing-2xl); line-height: 1.8;">Our durian plantation is located in the heart of Southern Thailand's premier durian-growing region, where optimal climate conditions and rich soil produce some of the world's finest durian varieties.</p>
+            </div>
+            <div class="project-highlights">
+                <div class="highlight-bento">
+                    <span class="highlight-icon">📍</span>
+                    <div class="highlight-content">
+                        <h4 data-i18n="project.overview.location.title">Location</h4>
+                        <p data-i18n="project.overview.location.regions">Orchard Across Thailand - North, Central, Northeast, South, West</p>
+                    </div>
+                </div>
+                <div class="highlight-bento">
+                    <span class="highlight-icon">📏</span>
+                    <div class="highlight-content">
+                        <h4 data-i18n="project.overview.size.title">Land Size</h4>
+                        <p data-i18n="project.overview.size.text">100+ acres</p>
+                    </div>
+                </div>
+                <div class="highlight-bento">
+                    <span class="highlight-icon">🌳</span>
+                    <div class="highlight-content">
+                        <h4 data-i18n="project.overview.trees.title">Durian Trees</h4>
+                        <p data-i18n="project.overview.trees.text">2,000+ trees</p>
+                    </div>
+                </div>
+                <div class="highlight-bento">
+                    <span class="highlight-icon">📅</span>
+                    <div class="highlight-content">
+                        <h4 data-i18n="project.overview.partnership.title">Partnership</h4>
+                        <p data-i18n="project.overview.partnership.text">50-year lease</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Durian Varieties -->
+    <section class="section section-bg">
+        <div class="container">
+            <h2 class="section-title" data-i18n="project.varieties.title">Durian Varieties</h2>
+            <div class="varieties-grid">
+                <div class="variety-card">
+                    <div class="variety-header">
+                        <span class="variety-emoji">👑</span>
+                        <h3 data-i18n="project.varieties.monthong.title">Monthong (Golden Pillow)</h3>
+                    </div>
+                    <div class="variety-body">
+                        <p data-i18n="project.varieties.monthong.description">The most popular Thai durian variety, known for its sweet, creamy flesh and mild aroma.</p>
+                        <ul class="variety-features">
+                            <li data-i18n="project.varieties.monthong.f1">✓ High yield production</li>
+                            <li data-i18n="project.varieties.monthong.f2">✓ Long shelf life</li>
+                            <li data-i18n="project.varieties.monthong.f3">✓ Premium market price</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="variety-card">
+                    <div class="variety-header">
+                        <span class="variety-emoji">💛</span>
+                        <h3 data-i18n="project.varieties.chanee.title">Chanee (Gibbon)</h3>
+                    </div>
+                    <div class="variety-body">
+                        <p data-i18n="project.varieties.chanee.description">A traditional variety with intense flavor and strong aroma. Preferred by durian connoisseurs.</p>
+                        <ul class="variety-features">
+                            <li data-i18n="project.varieties.chanee.f1">✓ Intense flavor profile</li>
+                            <li data-i18n="project.varieties.chanee.f2">✓ Loyal customer base</li>
+                            <li data-i18n="project.varieties.chanee.f3">✓ Heritage variety</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="variety-card">
+                    <div class="variety-header">
+                        <span class="variety-emoji">⭐</span>
+                        <h3 data-i18n="project.varieties.premium.title">Premium Varieties</h3>
+                    </div>
+                    <div class="variety-body">
+                        <p data-i18n="project.varieties.premium.description">Including Kan Yao, Kradum, and other specialty varieties that command premium prices.</p>
+                        <ul class="variety-features">
+                            <li data-i18n="project.varieties.premium.f1">✓ Ultra-premium pricing</li>
+                            <li data-i18n="project.varieties.premium.f2">✓ Limited production</li>
+                            <li data-i18n="project.varieties.premium.f3">✓ Export quality</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultivation Process -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="project.cultivation.title">Cultivation Process</h2>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4 data-i18n="project.cultivation.step1.title">Land Preparation</h4>
+                    <p data-i18n="project.cultivation.step1.description">Soil testing, drainage systems, and organic matter enrichment.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4 data-i18n="project.cultivation.step2.title">Planting</h4>
+                    <p data-i18n="project.cultivation.step2.description">Grafted saplings from certified nurseries, optimal spacing.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4 data-i18n="project.cultivation.step3.title">Care & Maintenance</h4>
+                    <p data-i18n="project.cultivation.step3.description">Regular pruning, organic fertilization, pest management.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h4 data-i18n="project.cultivation.step4.title">Harvest</h4>
+                    <p data-i18n="project.cultivation.step4.description">Careful hand-picking at optimal maturity, quality sorting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infrastructure -->
+    <section class="section section-bg">
+        <div class="container">
+            <h2 class="section-title" data-i18n="project.infrastructure.title">Farm Infrastructure</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💧</div>
+                    <h3 data-i18n="project.infrastructure.irrigation.title">Irrigation System</h3>
+                    <p data-i18n="project.infrastructure.irrigation.description">Modern drip irrigation ensuring optimal water distribution.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛤️</div>
+                    <h3 data-i18n="project.infrastructure.access.title">Access Roads</h3>
+                    <p data-i18n="project.infrastructure.access.description">Internal roads for easy orchard access and harvest transport.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏚️</div>
+                    <h3 data-i18n="project.infrastructure.storage.title">Storage Facilities</h3>
+                    <p data-i18n="project.infrastructure.storage.description">Climate-controlled storage for post-harvest handling.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 data-i18n="project.infrastructure.security.title">Security</h3>
+                    <p data-i18n="project.infrastructure.security.description">Fenced perimeter and 24/7 monitoring for crop protection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h4><span>🌴</span> Durian Asset Partnership</h4>
+                    <p data-i18n="footer.about">Your trusted partner for agricultural land investment in Thailand.</p>
+                </div>
+                <div class="footer-section footer-links">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="project.html" data-i18n="nav.project">Project</a></li>
+                        <li><a href="partnership.html" data-i18n="nav.partnership">Partnership</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section footer-contact">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <p>📍 Central Thailand, Northeast Thailand, Southern Thailand</p>
+                    <p>📧 siwabhat.tanin@gmail.com</p>
+                    <p>📱 +66 93 191 9166</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2024 Durian Asset Partnership. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

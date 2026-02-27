@@ -1,0 +1,96 @@
+# robots.txt for Thailand Durian Asset Partnership
+# Optimized for China Search Engines (Baidu, 360, Sogou)
+
+User-agent: Baiduspider
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /private/
+Disallow: /admin/
+Disallow: /tmp/
+
+User-agent: Baiduspider-image
+Allow: /
+Allow: /assets/
+Disallow: /private/
+
+User-agent: 360Spider
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /private/
+Disallow: /admin/
+
+User-agent: Sogou web spider
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /private/
+Disallow: /admin/
+
+User-agent: Sogou inst spider
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Disallow: /private/
+
+User-agent: ShenmaSpider
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /private/
+Disallow: /admin/
+
+# Google (for international users)
+User-agent: Googlebot
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /private/
+Disallow: /admin/
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /assets/
+Disallow: /private/
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /private/
+Disallow: /admin/
+
+# Default for other crawlers
+User-agent: *
+Allow: /
+Allow: /zh/
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+Disallow: /private/
+Disallow: /admin/
+Disallow: /tmp/
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Sitemap locations
+Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://yourdomain.com/sitemap-baidu.xml
+
+# Host (optional - specify preferred domain)
+Host: https://yourdomain.com

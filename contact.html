@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Durian Asset Partnership</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🌴</span>
+                <span class="logo-text">Durian Asset Partnership</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li><a href="about.html" class="nav-link" data-i18n="nav.about">About Us</a></li>
+                <li><a href="project.html" class="nav-link" data-i18n="nav.project">Project</a></li>
+                <li><a href="partnership.html" class="nav-link" data-i18n="nav.partnership">Partnership</a></li>
+                <li><a href="contact.html" class="nav-link active" data-i18n="nav.contact">Contact</a></li>
+                <li class="lang-switch">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" data-lang="zh">中文</button>
+                </li>
+                <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                    🌙
+                </button>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <h1 data-i18n="contact.title">Contact Us</h1>
+                <p data-i18n="contact.subtitle">Get in Touch About Investment Opportunities</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <h2 data-i18n="contact.info.title">Contact Information</h2>
+                    <p data-i18n="contact.info.description">Have questions about our durian partnership opportunities? We're here to help you understand our investment model and answer any questions.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4 data-i18n="contact.info.location.title">Location</h4>
+                                <p data-i18n="contact.info.location.text">Central Thailand, Northeast Thailand, Southern Thailand</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4 data-i18n="contact.info.email.title">Email</h4>
+                                <p>siwabhat.tanin@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <h4 data-i18n="contact.info.phone.title">Phone</h4>
+                                <p>+66 93 191 9166</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <div>
+                                <h4 data-i18n="contact.info.wechat.title">WeChat</h4>
+                                <p>GTconcept</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕐</span>
+                            <div>
+                                <h4 data-i18n="contact.info.hours.title">Business Hours</h4>
+                                <p data-i18n="contact.info.hours.text">Monday - Friday<br>9:00 AM - 6:00 PM (GMT+7)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: var(--spacing-xl); padding: var(--spacing-md); background: white; border-radius: var(--radius-md);">
+                        <h4 style="font-size: 0.8125rem; font-weight: 600; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--spacing-xs);" data-i18n="contact.info.languages.title">Languages Supported</h4>
+                        <p style="color: var(--color-text);">
+                            <span style="color: #1a4d2e; font-weight: 600;">English</span>, 
+                            <span style="color: #c41e3a; font-weight: 600;">中文 (Chinese)</span>, 
+                            <span style="color: #005bac; font-weight: 600;">ภาษาไทย (Thai)</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2 data-i18n="contact.form.title">Send Us a Message</h2>
+                    <form class="contact-form" id="contactForm" action="https://formsubmit.co/siwabhat.tanin@gmail.com" method="POST">
+                        <!-- FormSubmit Configuration -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="text" name="_honey" style="display:none">
+                        
+                        <div class="form-group">
+                            <label for="name" data-i18n="contact.form.name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="contact.form.email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-i18n="contact.form.phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="interest" data-i18n="contact.form.interest">Area of Interest</label>
+                            <select id="interest" name="interest">
+                                <option value="" data-i18n="contact.form.interest.select">Select an option</option>
+                                <option value="basic" data-i18n="partnership.tiers.basic.title">Basic Partnership</option>
+                                <option value="standard" data-i18n="partnership.tiers.standard.title">Standard Partnership</option>
+                                <option value="premium" data-i18n="partnership.tiers.premium.title">Premium Partnership</option>
+                                <option value="general" data-i18n="contact.form.interest.general">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="contact.form.message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large" data-i18n="contact.form.submit">Send Message</button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">✓</div>
+                        <h3 data-i18n="contact.form.success.title">Thank You!</h3>
+                        <p data-i18n="contact.form.success.message">Your message has been sent. We'll get back to you within 2 business days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <section class="section section-bg">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact.location.title">Project Location</h2>
+            <div class="bento-card" style="text-align: center; padding: var(--spacing-2xl);">
+                <span style="font-size: 5rem; display: block; margin-bottom: var(--spacing-md);">🗺️</span>
+                <p style="font-size: 1.25rem; font-weight: 600; color: var(--color-primary); margin-bottom: var(--spacing-sm);" data-i18n="contact.location.text">All Regions of Thailand - Premium Durian Growing Areas Across the Country</p>
+                <small style="color: var(--color-text-muted);" data-i18n="contact.location.note">Exact location provided to serious investors</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h4><span>🌴</span> Durian Asset Partnership</h4>
+                    <p data-i18n="footer.about">Your trusted partner for agricultural land investment in Thailand.</p>
+                </div>
+                <div class="footer-section footer-links">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="project.html" data-i18n="nav.project">Project</a></li>
+                        <li><a href="partnership.html" data-i18n="nav.partnership">Partnership</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section footer-contact">
+                    <h4 data-i18n="footer.contact">Contact</h4>
+                    <p>📍 Central Thailand, Northeast Thailand, Southern Thailand</p>
+                    <p>📧 siwabhat.tanin@gmail.com</p>
+                    <p>📱 +66 93 191 9166</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2024 Durian Asset Partnership. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
